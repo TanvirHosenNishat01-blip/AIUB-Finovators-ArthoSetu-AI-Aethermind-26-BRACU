@@ -11,7 +11,13 @@
 A micro-retailer in Bangladesh often records sales in a paper *halkhata*, pays suppliers over mobile financial services, and covers household costs from the same cash drawer. ArthoSetu AI proposes bringing these everyday records into a borrower-owned, consent-based Financial Passport so borrowers and field officers can understand real cash capacity before borrowing and spot potential strain early.
 
 **Round 1 Concept Prototype — Demonstration data only. No live financial services or AI predictions. Backend, database, API, and AI/ML implementation are reserved for the officially permitted finalist development window.**
-
+<br><br>
+**aethermind.bracucc.org/dashboard [Teams Information]**
+<br><br>
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/b0404084-0e01-43c9-a72f-4efb7035b610" />
+<br><br>
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/e5b2c510-4e32-4da8-9762-f69471e828ca" />
+<br><br>
 ### Homepage Hero & National Inclusion Context (`/#home`)
 
 ![Homepage Hero and National Financial Inclusion Context](screenshots/home.png)
